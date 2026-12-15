@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aakashpro50.github.io/digidas/sitemap.xml
