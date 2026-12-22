@@ -32,14 +32,33 @@
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@type": "Organization",
+   "@type": [
+    "Organization",
+    "OnlineStore"
+   ],
    "@id": "https://aakashpro50.github.io/digidas/#org",
    "name": "DigiDas",
    "url": "https://aakashpro50.github.io/digidas/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://aakashpro50.github.io/digidas/favicon-512.png",
+    "width": 512,
+    "height": 512
+   },
+   "image": "https://aakashpro50.github.io/digidas/og-image.png",
    "email": "digidas.official@gmail.com",
    "founder": {
     "@type": "Person",
     "name": "Akash Das"
+   },
+   "areaServed": "IN",
+   "hasMerchantReturnPolicy": {
+    "@type": "MerchantReturnPolicy",
+    "@id": "https://aakashpro50.github.io/digidas/#return-policy",
+    "applicableCountry": "IN",
+    "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+    "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html",
+    "itemCondition": "https://schema.org/NewCondition"
    }
   },
   {
@@ -49,7 +68,11 @@
    "name": "DigiDas",
    "publisher": {
     "@id": "https://aakashpro50.github.io/digidas/#org"
-   }
+   },
+   "inLanguage": [
+    "en-IN",
+    "hi-IN"
+   ]
   },
   {
    "@type": "ItemList",
@@ -62,18 +85,61 @@
      "position": 1,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p1",
       "name": "Ultimate AI Prompt Pack",
       "description": "543 AI prompts, 15 categories, 34 pages — English + Hinglish",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/ultimate-ai-prompt-pack.jpg"
+      ],
+      "sku": "DD-01",
+      "category": "AI Prompts",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p1",
        "price": "149",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Ultimate%20AI%20Prompt%20Pack%20%28Rs.149%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -82,18 +148,61 @@
      "position": 2,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p2",
       "name": "AI Video + Voiceover Starter Pack",
       "description": "10 ready-to-shoot scripts, 30 hooks, 50 AI video prompts and a 7-day content plan.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/ai-video-voiceover-starter-pack.jpg"
+      ],
+      "sku": "DD-02",
+      "category": "Creator Kits",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p2",
        "price": "299",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20AI%20Video%20%2B%20Voiceover%20Starter%20Pack%20%28Rs.299%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -102,18 +211,61 @@
      "position": 3,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p3",
       "name": "Trending AI Photo + Video Prompts 2026",
       "description": "50 photo prompts (retro 90s, cinematic, headshots) and 30 video prompts for Veo, Sora and Runway.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/trending-ai-photo-video-prompts-2026.jpg"
+      ],
+      "sku": "DD-03",
+      "category": "AI Prompts",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p3",
        "price": "149",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Trending%20AI%20Photo%20%2B%20Video%20Prompts%202026%20%28Rs.149%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -122,18 +274,61 @@
      "position": 4,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p4",
       "name": "AI Mastery Video Course — 7 Days",
       "description": "7-day guided course: daily free YouTube lessons plus a 19-page workbook PDF with notes and exercises.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/ai-mastery-video-course-7-days.jpg"
+      ],
+      "sku": "DD-04",
+      "category": "AI Prompts",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p4",
        "price": "149",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20AI%20Mastery%20Video%20Course%20%E2%80%94%207%20Days%20%28Rs.149%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -142,18 +337,61 @@
      "position": 5,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p5",
       "name": "Creator Toolkit — The Complete Creator Kit",
       "description": "Planner, captions, hooks, hashtags, bios, reel scripts, client DMs and a growth checklist in one kit.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/creator-toolkit-the-complete-creator-kit.jpg"
+      ],
+      "sku": "DD-05",
+      "category": "Creator Kits",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p5",
        "price": "249",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Creator%20Toolkit%20%E2%80%94%20The%20Complete%20Creator%20Kit%20%28Rs.249%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -162,18 +400,61 @@
      "position": 6,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p6",
       "name": "Faceless YouTube Kit — 0 to 1000 Subscribers",
       "description": "Niche selection, 50 video ideas, script templates, voiceover steps and a thumbnail plan.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/faceless-youtube-kit-0-to-1000-subscribers.jpg"
+      ],
+      "sku": "DD-06",
+      "category": "Creator Kits",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p6",
        "price": "199",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Faceless%20YouTube%20Kit%20%E2%80%94%200%20to%201000%20Subscribers%20%28Rs.199%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -182,18 +463,61 @@
      "position": 7,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p7",
       "name": "Instagram Growth Playbook 2026",
       "description": "Reels, hooks, hashtags and a 30-day posting system to grow a real audience.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/instagram-growth-playbook-2026.jpg"
+      ],
+      "sku": "DD-07",
+      "category": "Creator Kits",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p7",
        "price": "149",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Instagram%20Growth%20Playbook%202026%20%28Rs.149%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -202,18 +526,61 @@
      "position": 8,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p8",
       "name": "Mobile Video Editing Masterclass — CapCut + VN",
       "description": "Pro reels from your phone: transitions, captions, beat-sync and colour grading, step by step.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/mobile-video-editing-masterclass-capcut-vn.jpg"
+      ],
+      "sku": "DD-08",
+      "category": "Creator Kits",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p8",
        "price": "99",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Mobile%20Video%20Editing%20Masterclass%20%E2%80%94%20CapCut%20%2B%20VN%20%28Rs.99%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -222,18 +589,61 @@
      "position": 9,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p9",
       "name": "Canva Design Kit + Mini-Course",
       "description": "Posts, logos, thumbnails and a brand kit for non-designers, with short video lessons.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/canva-design-kit-mini-course.jpg"
+      ],
+      "sku": "DD-09",
+      "category": "Creator Kits",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p9",
        "price": "99",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Canva%20Design%20Kit%20%2B%20Mini-Course%20%28Rs.99%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -242,18 +652,61 @@
      "position": 10,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p10",
       "name": "Mobile Photography Pro Guide",
       "description": "Composition, lighting and editing recipes to get better photos from your phone.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/mobile-photography-pro-guide.jpg"
+      ],
+      "sku": "DD-10",
+      "category": "Creator Kits",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p10",
        "price": "49",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Mobile%20Photography%20Pro%20Guide%20%28Rs.49%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -262,18 +715,61 @@
      "position": 11,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p11",
       "name": "Hinglish Copywriting Swipe File",
       "description": "200 headlines, 50 ad templates and 100 CTAs written for an Indian audience.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/hinglish-copywriting-swipe-file.jpg"
+      ],
+      "sku": "DD-11",
+      "category": "Creator Kits",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p11",
        "price": "99",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Hinglish%20Copywriting%20Swipe%20File%20%28Rs.99%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -282,18 +778,61 @@
      "position": 12,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p12",
       "name": "Prompt Engineering Pro",
       "description": "Frameworks, debugging steps and 100 advanced prompts for better AI output.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/prompt-engineering-pro.jpg"
+      ],
+      "sku": "DD-12",
+      "category": "AI Prompts",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p12",
        "price": "149",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Prompt%20Engineering%20Pro%20%28Rs.149%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -302,18 +841,61 @@
      "position": 13,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p13",
       "name": "AI Tools Bible 2026",
       "description": "100+ AI tools in one list: what each one does, free or paid, and the first prompt to try.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/ai-tools-bible-2026.jpg"
+      ],
+      "sku": "DD-13",
+      "category": "AI Prompts",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p13",
        "price": "49",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20AI%20Tools%20Bible%202026%20%28Rs.49%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -322,18 +904,61 @@
      "position": 14,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p14",
       "name": "AI Side Hustles 2026 — 25 Zero Investment Ideas",
       "description": "25 AI side hustles you can start from a phone or laptop: setup, tools and a first-payment plan.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/ai-side-hustles-2026-25-zero-investment-ideas.jpg"
+      ],
+      "sku": "DD-14",
+      "category": "Money & Career Guides",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p14",
        "price": "179",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20AI%20Side%20Hustles%202026%20%E2%80%94%2025%20Zero%20Investment%20Ideas%20%28Rs.179%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -342,18 +967,61 @@
      "position": 15,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p15",
       "name": "Digital Product Seller Kit",
       "description": "Idea to Instamojo listing: making the product, pricing it and launching it.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/digital-product-seller-kit.jpg"
+      ],
+      "sku": "DD-15",
+      "category": "Money & Career Guides",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p15",
        "price": "199",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Digital%20Product%20Seller%20Kit%20%28Rs.199%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -362,18 +1030,61 @@
      "position": 16,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p16",
       "name": "Freelancing Starter Kit — First Client to Payment",
       "description": "Profile setup, gig pricing, client DMs, proposal templates and getting paid safely.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/freelancing-starter-kit-first-client-to-payment.jpg"
+      ],
+      "sku": "DD-16",
+      "category": "Money & Career Guides",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p16",
        "price": "199",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Freelancing%20Starter%20Kit%20%E2%80%94%20First%20Client%20to%20Payment%20%28Rs.199%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -382,18 +1093,61 @@
      "position": 17,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p17",
       "name": "WhatsApp Marketing Kit — 50+ Message Templates",
       "description": "50+ ready templates: follow-ups, offers, group marketing and festival messages.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/whatsapp-marketing-kit-50-message-templates.jpg"
+      ],
+      "sku": "DD-17",
+      "category": "Money & Career Guides",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p17",
        "price": "149",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20WhatsApp%20Marketing%20Kit%20%E2%80%94%2050%2B%20Message%20Templates%20%28Rs.149%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -402,18 +1156,61 @@
      "position": 18,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p18",
       "name": "Affiliate Marketing Starter Kit India",
       "description": "Amazon Associates and Indian affiliate programs, plus a content plan to earn commission.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/affiliate-marketing-starter-kit-india.jpg"
+      ],
+      "sku": "DD-18",
+      "category": "Money & Career Guides",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p18",
        "price": "99",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Affiliate%20Marketing%20Starter%20Kit%20India%20%28Rs.99%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -422,18 +1219,61 @@
      "position": 19,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p19",
       "name": "Blogging + AI SEO Starter Kit 2026",
       "description": "Blog setup, keyword research, AI-assisted writing and ways to earn from ads and affiliate.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/blogging-ai-seo-starter-kit-2026.jpg"
+      ],
+      "sku": "DD-19",
+      "category": "Money & Career Guides",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p19",
        "price": "99",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Blogging%20%2B%20AI%20SEO%20Starter%20Kit%202026%20%28Rs.99%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -442,18 +1282,61 @@
      "position": 20,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p20",
       "name": "Secret Trading Strategies 2025",
       "description": "Candlestick patterns, risk management and 7 strategies with examples. Educational material only.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/secret-trading-strategies-2025.jpg"
+      ],
+      "sku": "DD-20",
+      "category": "Money & Career Guides",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p20",
        "price": "199",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Secret%20Trading%20Strategies%202025%20%28Rs.199%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -462,18 +1345,61 @@
      "position": 21,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p21",
       "name": "Stock Market Basics — Beginner Guide",
       "description": "Share market from zero: demat account, first investment, risk and long-term thinking. Educational material only.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/stock-market-basics-beginner-guide.jpg"
+      ],
+      "sku": "DD-21",
+      "category": "Money & Career Guides",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p21",
        "price": "99",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Stock%20Market%20Basics%20%E2%80%94%20Beginner%20Guide%20%28Rs.99%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -482,18 +1408,61 @@
      "position": 22,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p22",
       "name": "Personal Finance — First Salary Guide",
       "description": "Budgeting, emergency fund and SIP basics explained simply, with trackers.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/personal-finance-first-salary-guide.jpg"
+      ],
+      "sku": "DD-22",
+      "category": "Money & Career Guides",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p22",
        "price": "99",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Personal%20Finance%20%E2%80%94%20First%20Salary%20Guide%20%28Rs.99%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -502,18 +1471,61 @@
      "position": 23,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p23",
       "name": "Excel + Google Sheets Job-Ready Pack",
       "description": "40 formulas, pivot tables and dashboards, with practice exercises.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/excel-google-sheets-job-ready-pack.jpg"
+      ],
+      "sku": "DD-23",
+      "category": "Money & Career Guides",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p23",
        "price": "99",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Excel%20%2B%20Google%20Sheets%20Job-Ready%20Pack%20%28Rs.99%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -522,18 +1534,61 @@
      "position": 24,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p24",
       "name": "LinkedIn Branding & Job Magnet Kit",
       "description": "Profile makeover, 30 post ideas, DM scripts and a job search system.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/linkedin-branding-and-job-magnet-kit.jpg"
+      ],
+      "sku": "DD-24",
+      "category": "Money & Career Guides",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p24",
        "price": "99",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20LinkedIn%20Branding%20%26%20Job%20Magnet%20Kit%20%28Rs.99%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -542,18 +1597,61 @@
      "position": 25,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p25",
       "name": "Resume & Interview Mastery Kit",
       "description": "ATS-friendly resume formats, 60 interview answers and HR round scripts.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/resume-and-interview-mastery-kit.jpg"
+      ],
+      "sku": "DD-25",
+      "category": "Money & Career Guides",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p25",
        "price": "99",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Resume%20%26%20Interview%20Mastery%20Kit%20%28Rs.99%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -562,18 +1660,61 @@
      "position": 26,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p26",
       "name": "What Are People Thinking",
       "description": "The psychology of reading people: first impressions, body language and spotting lies. 12 chapters.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/what-are-people-thinking.jpg"
+      ],
+      "sku": "DD-26",
+      "category": "Mind & Habits",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p26",
        "price": "99",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20What%20Are%20People%20Thinking%20%28Rs.99%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -582,18 +1723,61 @@
      "position": 27,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p27",
       "name": "Spoken English Confidence — 30 Days",
       "description": "Daily 20-minute lessons, 500 sentences and interview English for Hindi speakers.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/spoken-english-confidence-30-days.jpg"
+      ],
+      "sku": "DD-27",
+      "category": "Mind & Habits",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p27",
        "price": "99",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Spoken%20English%20Confidence%20%E2%80%94%2030%20Days%20%28Rs.99%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -602,18 +1786,61 @@
      "position": 28,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p28",
       "name": "Student Exam Toolkit — Study Plan + Revision System",
       "description": "Pomodoro planner, revision timetable, memory techniques and an exam-day checklist.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/student-exam-toolkit-study-plan-revision-system.jpg"
+      ],
+      "sku": "DD-28",
+      "category": "Mind & Habits",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p28",
        "price": "149",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Student%20Exam%20Toolkit%20%E2%80%94%20Study%20Plan%20%2B%20Revision%20System%20%28Rs.149%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -622,18 +1849,61 @@
      "position": 29,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p29",
       "name": "Notion Life OS — Setup Guide",
       "description": "Build a Notion dashboard for goals, tasks, habits and notes, beginner friendly.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/notion-life-os-setup-guide.jpg"
+      ],
+      "sku": "DD-29",
+      "category": "Mind & Habits",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p29",
        "price": "99",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Notion%20Life%20OS%20%E2%80%94%20Setup%20Guide%20%28Rs.99%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -642,18 +1912,61 @@
      "position": 30,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p30",
       "name": "Manifestation Journal 30 Days",
       "description": "A 30-day guided journal with daily prompts, affirmations and evening reflection.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/manifestation-journal-30-days.jpg"
+      ],
+      "sku": "DD-30",
+      "category": "Mind & Habits",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p30",
        "price": "79",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Manifestation%20Journal%2030%20Days%20%28Rs.79%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -662,18 +1975,61 @@
      "position": 31,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p31",
       "name": "21-Day Focus & Habit Reset",
       "description": "Less phone, more deep work: one page a day for 21 days.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/21-day-focus-and-habit-reset.jpg"
+      ],
+      "sku": "DD-31",
+      "category": "Mind & Habits",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p31",
        "price": "49",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%2021-Day%20Focus%20%26%20Habit%20Reset%20%28Rs.49%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -682,18 +2038,61 @@
      "position": 32,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p32",
       "name": "Habits That Stick — 66-Day System",
       "description": "Habit science in simple language, with a 66-day tracker.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/habits-that-stick-66-day-system.jpg"
+      ],
+      "sku": "DD-32",
+      "category": "Mind & Habits",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p32",
        "price": "49",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Habits%20That%20Stick%20%E2%80%94%2066-Day%20System%20%28Rs.49%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -702,18 +2101,61 @@
      "position": 33,
      "item": {
       "@type": "Product",
+      "@id": "https://aakashpro50.github.io/digidas/#p33",
       "name": "Money Mindset — The Psychology of Saving",
       "description": "Saving psychology and a 30-day money mindset reset.",
+      "image": [
+       "https://aakashpro50.github.io/digidas/covers/money-mindset-the-psychology-of-saving.jpg"
+      ],
+      "sku": "DD-33",
+      "category": "Mind & Habits",
       "brand": {
        "@type": "Brand",
        "name": "DigiDas"
       },
       "offers": {
        "@type": "Offer",
+       "url": "https://aakashpro50.github.io/digidas/#p33",
        "price": "49",
        "priceCurrency": "INR",
        "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Money%20Mindset%20%E2%80%94%20The%20Psychology%20of%20Saving%20%28Rs.49%29"
+       "itemCondition": "https://schema.org/NewCondition",
+       "seller": {
+        "@id": "https://aakashpro50.github.io/digidas/#org"
+       },
+       "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "IN",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+        "merchantReturnLink": "https://aakashpro50.github.io/digidas/refund-policy.html"
+       },
+       "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+         "@type": "MonetaryAmount",
+         "value": "0",
+         "currency": "INR"
+        },
+        "shippingDestination": {
+         "@type": "DefinedRegion",
+         "addressCountry": "IN"
+        },
+        "deliveryTime": {
+         "@type": "ShippingDeliveryTime",
+         "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         },
+         "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+         }
+        }
+       }
       }
      }
     },
@@ -721,19 +2163,15 @@
      "@type": "ListItem",
      "position": 34,
      "item": {
-      "@type": "Product",
+      "@type": "DigitalDocument",
+      "@id": "https://aakashpro50.github.io/digidas/#p34",
       "name": "Free 20 AI Prompts — Sample Pack",
       "description": "20 AI prompts, free. Check the quality before buying a bigger pack.",
-      "brand": {
-       "@type": "Brand",
-       "name": "DigiDas"
-      },
-      "offers": {
-       "@type": "Offer",
-       "price": "0",
-       "priceCurrency": "INR",
-       "availability": "https://schema.org/InStock",
-       "url": "https://wa.me/917004202722?text=Hi%20DigiDas%21%20Free%20sample%20pack%20chahiye"
+      "image": "https://aakashpro50.github.io/digidas/covers/free-20-ai-prompts-sample-pack.jpg",
+      "url": "https://aakashpro50.github.io/digidas/#p34",
+      "isAccessibleForFree": true,
+      "publisher": {
+       "@id": "https://aakashpro50.github.io/digidas/#org"
       }
      }
     }
@@ -1129,73 +2567,73 @@ h1{font-size:clamp(2rem,4.1vw,3.05rem);letter-spacing:-.02em;max-width:640px}
       <button class="chip" data-f="free" data-i18n="f_free">🎁 Free</button>
     </div>
     <div class="grid">
-      <div class="pcard rv" data-cat="ai"><div class="glow" style="background:radial-gradient(circle,#7c3aed,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#7c3aed,#ec4899)">🤖</div><span class="tag t-ai" data-i18n="tag_ai">AI</span></div><h3 data-i18n="p1.t">Ultimate AI Prompt Pack</h3><p data-i18n="p1.d">543 AI prompts, 15 categories, 34 pages — English + Hinglish</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹149</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Ultimate%20AI%20Prompt%20Pack%20%28Rs.149%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p1" class="pcard rv" data-cat="ai"><div class="glow" style="background:radial-gradient(circle,#7c3aed,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#7c3aed,#ec4899)">🤖</div><span class="tag t-ai" data-i18n="tag_ai">AI</span></div><h3 data-i18n="p1.t">Ultimate AI Prompt Pack</h3><p data-i18n="p1.d">543 AI prompts, 15 categories, 34 pages — English + Hinglish</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹149</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Ultimate%20AI%20Prompt%20Pack%20%28Rs.149%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="creator"><div class="glow" style="background:radial-gradient(circle,#f59e0b,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#f59e0b,#ec4899)">🎬</div><span class="tag t-creator" data-i18n="tag_creator">Creator</span></div><h3 data-i18n="p2.t">AI Video + Voiceover Starter Pack</h3><p data-i18n="p2.d">10 ready-to-shoot scripts, 30 hooks, 50 AI video prompts and a 7-day content plan.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹299</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20AI%20Video%20%2B%20Voiceover%20Starter%20Pack%20%28Rs.299%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p2" class="pcard rv" data-cat="creator"><div class="glow" style="background:radial-gradient(circle,#f59e0b,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#f59e0b,#ec4899)">🎬</div><span class="tag t-creator" data-i18n="tag_creator">Creator</span></div><h3 data-i18n="p2.t">AI Video + Voiceover Starter Pack</h3><p data-i18n="p2.d">10 ready-to-shoot scripts, 30 hooks, 50 AI video prompts and a 7-day content plan.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹299</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20AI%20Video%20%2B%20Voiceover%20Starter%20Pack%20%28Rs.299%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="ai"><div class="glow" style="background:radial-gradient(circle,#ec4899,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#ec4899,#f59e0b)">📸</div><span class="tag t-ai" data-i18n="tag_ai">AI</span></div><h3 data-i18n="p3.t">Trending AI Photo + Video Prompts 2026</h3><p data-i18n="p3.d">50 photo prompts (retro 90s, cinematic, headshots) and 30 video prompts for Veo, Sora and Runway.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹149</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Trending%20AI%20Photo%20%2B%20Video%20Prompts%202026%20%28Rs.149%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p3" class="pcard rv" data-cat="ai"><div class="glow" style="background:radial-gradient(circle,#ec4899,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#ec4899,#f59e0b)">📸</div><span class="tag t-ai" data-i18n="tag_ai">AI</span></div><h3 data-i18n="p3.t">Trending AI Photo + Video Prompts 2026</h3><p data-i18n="p3.d">50 photo prompts (retro 90s, cinematic, headshots) and 30 video prompts for Veo, Sora and Runway.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹149</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Trending%20AI%20Photo%20%2B%20Video%20Prompts%202026%20%28Rs.149%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="ai"><div class="glow" style="background:radial-gradient(circle,#7c3aed,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)">🎓</div><span class="tag t-course" data-i18n="tag_course">Course</span></div><h3 data-i18n="p4.t">AI Mastery Video Course — 7 Days</h3><p data-i18n="p4.d">7-day guided course: daily free YouTube lessons plus a 19-page workbook PDF with notes and exercises.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹149</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20AI%20Mastery%20Video%20Course%20%E2%80%94%207%20Days%20%28Rs.149%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p4" class="pcard rv" data-cat="ai"><div class="glow" style="background:radial-gradient(circle,#7c3aed,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)">🎓</div><span class="tag t-course" data-i18n="tag_course">Course</span></div><h3 data-i18n="p4.t">AI Mastery Video Course — 7 Days</h3><p data-i18n="p4.d">7-day guided course: daily free YouTube lessons plus a 19-page workbook PDF with notes and exercises.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹149</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20AI%20Mastery%20Video%20Course%20%E2%80%94%207%20Days%20%28Rs.149%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="creator"><div class="glow" style="background:radial-gradient(circle,#fbbf24,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#fbbf24,#ec4899)">🏆</div><span class="tag t-creator" data-i18n="tag_creator">Creator</span></div><h3 data-i18n="p5.t">Creator Toolkit — The Complete Creator Kit</h3><p data-i18n="p5.d">Planner, captions, hooks, hashtags, bios, reel scripts, client DMs and a growth checklist in one kit.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹249</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Creator%20Toolkit%20%E2%80%94%20The%20Complete%20Creator%20Kit%20%28Rs.249%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p5" class="pcard rv" data-cat="creator"><div class="glow" style="background:radial-gradient(circle,#fbbf24,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#fbbf24,#ec4899)">🏆</div><span class="tag t-creator" data-i18n="tag_creator">Creator</span></div><h3 data-i18n="p5.t">Creator Toolkit — The Complete Creator Kit</h3><p data-i18n="p5.d">Planner, captions, hooks, hashtags, bios, reel scripts, client DMs and a growth checklist in one kit.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹249</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Creator%20Toolkit%20%E2%80%94%20The%20Complete%20Creator%20Kit%20%28Rs.249%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="creator"><div class="glow" style="background:radial-gradient(circle,#22c55e,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#22c55e,#0ea5e9)">🤫</div><span class="tag t-creator" data-i18n="tag_creator">Creator</span></div><h3 data-i18n="p6.t">Faceless YouTube Kit — 0 to 1000 Subscribers</h3><p data-i18n="p6.d">Niche selection, 50 video ideas, script templates, voiceover steps and a thumbnail plan.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹199</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Faceless%20YouTube%20Kit%20%E2%80%94%200%20to%201000%20Subscribers%20%28Rs.199%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p6" class="pcard rv" data-cat="creator"><div class="glow" style="background:radial-gradient(circle,#22c55e,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#22c55e,#0ea5e9)">🤫</div><span class="tag t-creator" data-i18n="tag_creator">Creator</span></div><h3 data-i18n="p6.t">Faceless YouTube Kit — 0 to 1000 Subscribers</h3><p data-i18n="p6.d">Niche selection, 50 video ideas, script templates, voiceover steps and a thumbnail plan.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹199</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Faceless%20YouTube%20Kit%20%E2%80%94%200%20to%201000%20Subscribers%20%28Rs.199%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="creator"><div class="glow" style="background:radial-gradient(circle,#ec4899,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#ec4899,#8b5cf6)">📱</div><span class="tag t-creator" data-i18n="tag_creator">Creator</span></div><h3 data-i18n="p7.t">Instagram Growth Playbook 2026</h3><p data-i18n="p7.d">Reels, hooks, hashtags and a 30-day posting system to grow a real audience.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹149</b></div></div><a class="buy" style="background:linear-gradient(135deg,#ec4899,#8b5cf6)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Instagram%20Growth%20Playbook%202026%20%28Rs.149%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p7" class="pcard rv" data-cat="creator"><div class="glow" style="background:radial-gradient(circle,#ec4899,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#ec4899,#8b5cf6)">📱</div><span class="tag t-creator" data-i18n="tag_creator">Creator</span></div><h3 data-i18n="p7.t">Instagram Growth Playbook 2026</h3><p data-i18n="p7.d">Reels, hooks, hashtags and a 30-day posting system to grow a real audience.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹149</b></div></div><a class="buy" style="background:linear-gradient(135deg,#ec4899,#8b5cf6)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Instagram%20Growth%20Playbook%202026%20%28Rs.149%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="creator"><div class="glow" style="background:radial-gradient(circle,#0284c7,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#0284c7,#22d3ee)">🎞️</div><span class="tag t-creator" data-i18n="tag_creator">Creator</span></div><h3 data-i18n="p8.t">Mobile Video Editing Masterclass — CapCut + VN</h3><p data-i18n="p8.d">Pro reels from your phone: transitions, captions, beat-sync and colour grading, step by step.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#0284c7,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Mobile%20Video%20Editing%20Masterclass%20%E2%80%94%20CapCut%20%2B%20VN%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p8" class="pcard rv" data-cat="creator"><div class="glow" style="background:radial-gradient(circle,#0284c7,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#0284c7,#22d3ee)">🎞️</div><span class="tag t-creator" data-i18n="tag_creator">Creator</span></div><h3 data-i18n="p8.t">Mobile Video Editing Masterclass — CapCut + VN</h3><p data-i18n="p8.d">Pro reels from your phone: transitions, captions, beat-sync and colour grading, step by step.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#0284c7,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Mobile%20Video%20Editing%20Masterclass%20%E2%80%94%20CapCut%20%2B%20VN%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="creator"><div class="glow" style="background:radial-gradient(circle,#ec4899,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#ec4899,#f59e0b)">🎨</div><span class="tag t-creator" data-i18n="tag_creator">Creator</span></div><h3 data-i18n="p9.t">Canva Design Kit + Mini-Course</h3><p data-i18n="p9.d">Posts, logos, thumbnails and a brand kit for non-designers, with short video lessons.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#ec4899,#f59e0b)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Canva%20Design%20Kit%20%2B%20Mini-Course%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p9" class="pcard rv" data-cat="creator"><div class="glow" style="background:radial-gradient(circle,#ec4899,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#ec4899,#f59e0b)">🎨</div><span class="tag t-creator" data-i18n="tag_creator">Creator</span></div><h3 data-i18n="p9.t">Canva Design Kit + Mini-Course</h3><p data-i18n="p9.d">Posts, logos, thumbnails and a brand kit for non-designers, with short video lessons.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#ec4899,#f59e0b)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Canva%20Design%20Kit%20%2B%20Mini-Course%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="creator"><div class="glow" style="background:radial-gradient(circle,#f59e0b,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#f59e0b,#ec4899)">📷</div><span class="tag t-creator" data-i18n="tag_creator">Creator</span></div><h3 data-i18n="p10.t">Mobile Photography Pro Guide</h3><p data-i18n="p10.d">Composition, lighting and editing recipes to get better photos from your phone.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹49</b></div></div><a class="buy" style="background:linear-gradient(135deg,#f59e0b,#ec4899)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Mobile%20Photography%20Pro%20Guide%20%28Rs.49%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p10" class="pcard rv" data-cat="creator"><div class="glow" style="background:radial-gradient(circle,#f59e0b,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#f59e0b,#ec4899)">📷</div><span class="tag t-creator" data-i18n="tag_creator">Creator</span></div><h3 data-i18n="p10.t">Mobile Photography Pro Guide</h3><p data-i18n="p10.d">Composition, lighting and editing recipes to get better photos from your phone.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹49</b></div></div><a class="buy" style="background:linear-gradient(135deg,#f59e0b,#ec4899)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Mobile%20Photography%20Pro%20Guide%20%28Rs.49%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="creator"><div class="glow" style="background:radial-gradient(circle,#f59e0b,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#f59e0b,#ec4899)">✍️</div><span class="tag t-creator" data-i18n="tag_creator">Creator</span></div><h3 data-i18n="p11.t">Hinglish Copywriting Swipe File</h3><p data-i18n="p11.d">200 headlines, 50 ad templates and 100 CTAs written for an Indian audience.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#f59e0b,#ec4899)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Hinglish%20Copywriting%20Swipe%20File%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p11" class="pcard rv" data-cat="creator"><div class="glow" style="background:radial-gradient(circle,#f59e0b,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#f59e0b,#ec4899)">✍️</div><span class="tag t-creator" data-i18n="tag_creator">Creator</span></div><h3 data-i18n="p11.t">Hinglish Copywriting Swipe File</h3><p data-i18n="p11.d">200 headlines, 50 ad templates and 100 CTAs written for an Indian audience.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#f59e0b,#ec4899)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Hinglish%20Copywriting%20Swipe%20File%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="ai"><div class="glow" style="background:radial-gradient(circle,#8b5cf6,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#8b5cf6,#22d3ee)">🧠</div><span class="tag t-ai" data-i18n="tag_ai">AI</span></div><h3 data-i18n="p12.t">Prompt Engineering Pro</h3><p data-i18n="p12.d">Frameworks, debugging steps and 100 advanced prompts for better AI output.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹149</b></div></div><a class="buy" style="background:linear-gradient(135deg,#8b5cf6,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Prompt%20Engineering%20Pro%20%28Rs.149%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p12" class="pcard rv" data-cat="ai"><div class="glow" style="background:radial-gradient(circle,#8b5cf6,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#8b5cf6,#22d3ee)">🧠</div><span class="tag t-ai" data-i18n="tag_ai">AI</span></div><h3 data-i18n="p12.t">Prompt Engineering Pro</h3><p data-i18n="p12.d">Frameworks, debugging steps and 100 advanced prompts for better AI output.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹149</b></div></div><a class="buy" style="background:linear-gradient(135deg,#8b5cf6,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Prompt%20Engineering%20Pro%20%28Rs.149%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="ai"><div class="glow" style="background:radial-gradient(circle,#0ea5e9,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#0ea5e9,#a3e635)">🧰</div><span class="tag t-ai" data-i18n="tag_ai">AI</span></div><h3 data-i18n="p13.t">AI Tools Bible 2026</h3><p data-i18n="p13.d">100+ AI tools in one list: what each one does, free or paid, and the first prompt to try.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹49</b></div></div><a class="buy" style="background:linear-gradient(135deg,#0ea5e9,#a3e635)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20AI%20Tools%20Bible%202026%20%28Rs.49%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p13" class="pcard rv" data-cat="ai"><div class="glow" style="background:radial-gradient(circle,#0ea5e9,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#0ea5e9,#a3e635)">🧰</div><span class="tag t-ai" data-i18n="tag_ai">AI</span></div><h3 data-i18n="p13.t">AI Tools Bible 2026</h3><p data-i18n="p13.d">100+ AI tools in one list: what each one does, free or paid, and the first prompt to try.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹49</b></div></div><a class="buy" style="background:linear-gradient(135deg,#0ea5e9,#a3e635)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20AI%20Tools%20Bible%202026%20%28Rs.49%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#16a34a,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#16a34a,#a3e635)">🚀</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p14.t">AI Side Hustles 2026 — 25 Zero Investment Ideas</h3><p data-i18n="p14.d">25 AI side hustles you can start from a phone or laptop: setup, tools and a first-payment plan.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹179</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20AI%20Side%20Hustles%202026%20%E2%80%94%2025%20Zero%20Investment%20Ideas%20%28Rs.179%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p14" class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#16a34a,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#16a34a,#a3e635)">🚀</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p14.t">AI Side Hustles 2026 — 25 Zero Investment Ideas</h3><p data-i18n="p14.d">25 AI side hustles you can start from a phone or laptop: setup, tools and a first-payment plan.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹179</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20AI%20Side%20Hustles%202026%20%E2%80%94%2025%20Zero%20Investment%20Ideas%20%28Rs.179%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#16a34a,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#16a34a,#a3e635)">🧾</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p15.t">Digital Product Seller Kit</h3><p data-i18n="p15.d">Idea to Instamojo listing: making the product, pricing it and launching it.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹199</b></div></div><a class="buy" style="background:linear-gradient(135deg,#16a34a,#a3e635)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Digital%20Product%20Seller%20Kit%20%28Rs.199%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p15" class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#16a34a,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#16a34a,#a3e635)">🧾</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p15.t">Digital Product Seller Kit</h3><p data-i18n="p15.d">Idea to Instamojo listing: making the product, pricing it and launching it.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹199</b></div></div><a class="buy" style="background:linear-gradient(135deg,#16a34a,#a3e635)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Digital%20Product%20Seller%20Kit%20%28Rs.199%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#4f46e5,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#4f46e5,#22d3ee)">💼</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p16.t">Freelancing Starter Kit — First Client to Payment</h3><p data-i18n="p16.d">Profile setup, gig pricing, client DMs, proposal templates and getting paid safely.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹199</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Freelancing%20Starter%20Kit%20%E2%80%94%20First%20Client%20to%20Payment%20%28Rs.199%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p16" class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#4f46e5,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#4f46e5,#22d3ee)">💼</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p16.t">Freelancing Starter Kit — First Client to Payment</h3><p data-i18n="p16.d">Profile setup, gig pricing, client DMs, proposal templates and getting paid safely.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹199</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Freelancing%20Starter%20Kit%20%E2%80%94%20First%20Client%20to%20Payment%20%28Rs.199%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#16a34a,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#16a34a,#22c55e)">💬</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p17.t">WhatsApp Marketing Kit — 50+ Message Templates</h3><p data-i18n="p17.d">50+ ready templates: follow-ups, offers, group marketing and festival messages.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹149</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20WhatsApp%20Marketing%20Kit%20%E2%80%94%2050%2B%20Message%20Templates%20%28Rs.149%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p17" class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#16a34a,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#16a34a,#22c55e)">💬</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p17.t">WhatsApp Marketing Kit — 50+ Message Templates</h3><p data-i18n="p17.d">50+ ready templates: follow-ups, offers, group marketing and festival messages.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹149</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20WhatsApp%20Marketing%20Kit%20%E2%80%94%2050%2B%20Message%20Templates%20%28Rs.149%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#16a34a,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#16a34a,#a3e635)">🛒</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p18.t">Affiliate Marketing Starter Kit India</h3><p data-i18n="p18.d">Amazon Associates and Indian affiliate programs, plus a content plan to earn commission.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#16a34a,#a3e635)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Affiliate%20Marketing%20Starter%20Kit%20India%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p18" class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#16a34a,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#16a34a,#a3e635)">🛒</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p18.t">Affiliate Marketing Starter Kit India</h3><p data-i18n="p18.d">Amazon Associates and Indian affiliate programs, plus a content plan to earn commission.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#16a34a,#a3e635)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Affiliate%20Marketing%20Starter%20Kit%20India%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#4f46e5,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#4f46e5,#22d3ee)">📝</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p19.t">Blogging + AI SEO Starter Kit 2026</h3><p data-i18n="p19.d">Blog setup, keyword research, AI-assisted writing and ways to earn from ads and affiliate.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#4f46e5,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Blogging%20%2B%20AI%20SEO%20Starter%20Kit%202026%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p19" class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#4f46e5,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#4f46e5,#22d3ee)">📝</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p19.t">Blogging + AI SEO Starter Kit 2026</h3><p data-i18n="p19.d">Blog setup, keyword research, AI-assisted writing and ways to earn from ads and affiliate.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#4f46e5,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Blogging%20%2B%20AI%20SEO%20Starter%20Kit%202026%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#059669,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#059669,#22d3ee)">📈</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p20.t">Secret Trading Strategies 2025</h3><p data-i18n="p20.d">Candlestick patterns, risk management and 7 strategies with examples. Educational material only.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹199</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Secret%20Trading%20Strategies%202025%20%28Rs.199%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p20" class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#059669,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#059669,#22d3ee)">📈</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p20.t">Secret Trading Strategies 2025</h3><p data-i18n="p20.d">Candlestick patterns, risk management and 7 strategies with examples. Educational material only.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹199</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Secret%20Trading%20Strategies%202025%20%28Rs.199%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#059669,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#059669,#22d3ee)">📊</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p21.t">Stock Market Basics — Beginner Guide</h3><p data-i18n="p21.d">Share market from zero: demat account, first investment, risk and long-term thinking. Educational material only.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#059669,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Stock%20Market%20Basics%20%E2%80%94%20Beginner%20Guide%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p21" class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#059669,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#059669,#22d3ee)">📊</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p21.t">Stock Market Basics — Beginner Guide</h3><p data-i18n="p21.d">Share market from zero: demat account, first investment, risk and long-term thinking. Educational material only.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#059669,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Stock%20Market%20Basics%20%E2%80%94%20Beginner%20Guide%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#f59e0b,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#f59e0b,#a3e635)">💰</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p22.t">Personal Finance — First Salary Guide</h3><p data-i18n="p22.d">Budgeting, emergency fund and SIP basics explained simply, with trackers.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#f59e0b,#a3e635)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Personal%20Finance%20%E2%80%94%20First%20Salary%20Guide%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p22" class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#f59e0b,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#f59e0b,#a3e635)">💰</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p22.t">Personal Finance — First Salary Guide</h3><p data-i18n="p22.d">Budgeting, emergency fund and SIP basics explained simply, with trackers.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#f59e0b,#a3e635)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Personal%20Finance%20%E2%80%94%20First%20Salary%20Guide%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#4f46e5,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#4f46e5,#22d3ee)">📉</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p23.t">Excel + Google Sheets Job-Ready Pack</h3><p data-i18n="p23.d">40 formulas, pivot tables and dashboards, with practice exercises.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#4f46e5,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Excel%20%2B%20Google%20Sheets%20Job-Ready%20Pack%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p23" class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#4f46e5,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#4f46e5,#22d3ee)">📉</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p23.t">Excel + Google Sheets Job-Ready Pack</h3><p data-i18n="p23.d">40 formulas, pivot tables and dashboards, with practice exercises.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#4f46e5,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Excel%20%2B%20Google%20Sheets%20Job-Ready%20Pack%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#0284c7,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#0284c7,#8b5cf6)">🔗</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p24.t">LinkedIn Branding &amp; Job Magnet Kit</h3><p data-i18n="p24.d">Profile makeover, 30 post ideas, DM scripts and a job search system.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#0284c7,#8b5cf6)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20LinkedIn%20Branding%20%26%20Job%20Magnet%20Kit%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p24" class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#0284c7,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#0284c7,#8b5cf6)">🔗</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p24.t">LinkedIn Branding &amp; Job Magnet Kit</h3><p data-i18n="p24.d">Profile makeover, 30 post ideas, DM scripts and a job search system.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#0284c7,#8b5cf6)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20LinkedIn%20Branding%20%26%20Job%20Magnet%20Kit%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#0284c7,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#0284c7,#a78bfa)">📄</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p25.t">Resume &amp; Interview Mastery Kit</h3><p data-i18n="p25.d">ATS-friendly resume formats, 60 interview answers and HR round scripts.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#0284c7,#a78bfa)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Resume%20%26%20Interview%20Mastery%20Kit%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p25" class="pcard rv" data-cat="earn"><div class="glow" style="background:radial-gradient(circle,#0284c7,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#0284c7,#a78bfa)">📄</div><span class="tag t-earn" data-i18n="tag_earn">Money</span></div><h3 data-i18n="p25.t">Resume &amp; Interview Mastery Kit</h3><p data-i18n="p25.d">ATS-friendly resume formats, 60 interview answers and HR round scripts.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#0284c7,#a78bfa)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Resume%20%26%20Interview%20Mastery%20Kit%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="mind"><div class="glow" style="background:radial-gradient(circle,#7c3aed,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#7c3aed,#ec4899)">🧠</div><span class="tag t-mind" data-i18n="tag_mind">Mind</span></div><h3 data-i18n="p26.t">What Are People Thinking</h3><p data-i18n="p26.d">The psychology of reading people: first impressions, body language and spotting lies. 12 chapters.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20What%20Are%20People%20Thinking%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p26" class="pcard rv" data-cat="mind"><div class="glow" style="background:radial-gradient(circle,#7c3aed,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#7c3aed,#ec4899)">🧠</div><span class="tag t-mind" data-i18n="tag_mind">Mind</span></div><h3 data-i18n="p26.t">What Are People Thinking</h3><p data-i18n="p26.d">The psychology of reading people: first impressions, body language and spotting lies. 12 chapters.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20What%20Are%20People%20Thinking%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="mind"><div class="glow" style="background:radial-gradient(circle,#f43f5e,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#f43f5e,#a78bfa)">🗣️</div><span class="tag t-mind" data-i18n="tag_mind">Mind</span></div><h3 data-i18n="p27.t">Spoken English Confidence — 30 Days</h3><p data-i18n="p27.d">Daily 20-minute lessons, 500 sentences and interview English for Hindi speakers.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#f43f5e,#a78bfa)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Spoken%20English%20Confidence%20%E2%80%94%2030%20Days%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p27" class="pcard rv" data-cat="mind"><div class="glow" style="background:radial-gradient(circle,#f43f5e,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#f43f5e,#a78bfa)">🗣️</div><span class="tag t-mind" data-i18n="tag_mind">Mind</span></div><h3 data-i18n="p27.t">Spoken English Confidence — 30 Days</h3><p data-i18n="p27.d">Daily 20-minute lessons, 500 sentences and interview English for Hindi speakers.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#f43f5e,#a78bfa)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Spoken%20English%20Confidence%20%E2%80%94%2030%20Days%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="mind"><div class="glow" style="background:radial-gradient(circle,#0ea5e9,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#0ea5e9,#8b5cf6)">📚</div><span class="tag t-mind" data-i18n="tag_mind">Mind</span></div><h3 data-i18n="p28.t">Student Exam Toolkit — Study Plan + Revision System</h3><p data-i18n="p28.d">Pomodoro planner, revision timetable, memory techniques and an exam-day checklist.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹149</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Student%20Exam%20Toolkit%20%E2%80%94%20Study%20Plan%20%2B%20Revision%20System%20%28Rs.149%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p28" class="pcard rv" data-cat="mind"><div class="glow" style="background:radial-gradient(circle,#0ea5e9,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#0ea5e9,#8b5cf6)">📚</div><span class="tag t-mind" data-i18n="tag_mind">Mind</span></div><h3 data-i18n="p28.t">Student Exam Toolkit — Study Plan + Revision System</h3><p data-i18n="p28.d">Pomodoro planner, revision timetable, memory techniques and an exam-day checklist.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹149</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Student%20Exam%20Toolkit%20%E2%80%94%20Study%20Plan%20%2B%20Revision%20System%20%28Rs.149%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="mind"><div class="glow" style="background:radial-gradient(circle,#7c3aed,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#7c3aed,#ec4899)">🗂️</div><span class="tag t-mind" data-i18n="tag_mind">Mind</span></div><h3 data-i18n="p29.t">Notion Life OS — Setup Guide</h3><p data-i18n="p29.d">Build a Notion dashboard for goals, tasks, habits and notes, beginner friendly.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#ec4899)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Notion%20Life%20OS%20%E2%80%94%20Setup%20Guide%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p29" class="pcard rv" data-cat="mind"><div class="glow" style="background:radial-gradient(circle,#7c3aed,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#7c3aed,#ec4899)">🗂️</div><span class="tag t-mind" data-i18n="tag_mind">Mind</span></div><h3 data-i18n="p29.t">Notion Life OS — Setup Guide</h3><p data-i18n="p29.d">Build a Notion dashboard for goals, tasks, habits and notes, beginner friendly.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹99</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#ec4899)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Notion%20Life%20OS%20%E2%80%94%20Setup%20Guide%20%28Rs.99%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="mind"><div class="glow" style="background:radial-gradient(circle,#0ea5e9,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#0ea5e9,#8b5cf6)">🌙</div><span class="tag t-mind" data-i18n="tag_mind">Mind</span></div><h3 data-i18n="p30.t">Manifestation Journal 30 Days</h3><p data-i18n="p30.d">A 30-day guided journal with daily prompts, affirmations and evening reflection.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹79</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Manifestation%20Journal%2030%20Days%20%28Rs.79%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p30" class="pcard rv" data-cat="mind"><div class="glow" style="background:radial-gradient(circle,#0ea5e9,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#0ea5e9,#8b5cf6)">🌙</div><span class="tag t-mind" data-i18n="tag_mind">Mind</span></div><h3 data-i18n="p30.t">Manifestation Journal 30 Days</h3><p data-i18n="p30.d">A 30-day guided journal with daily prompts, affirmations and evening reflection.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹79</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Manifestation%20Journal%2030%20Days%20%28Rs.79%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="mind"><div class="glow" style="background:radial-gradient(circle,#0ea5e9,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#0ea5e9,#8b5cf6)">🧘</div><span class="tag t-mind" data-i18n="tag_mind">Mind</span></div><h3 data-i18n="p31.t">21-Day Focus &amp; Habit Reset</h3><p data-i18n="p31.d">Less phone, more deep work: one page a day for 21 days.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹49</b></div></div><a class="buy" style="background:linear-gradient(135deg,#0ea5e9,#8b5cf6)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%2021-Day%20Focus%20%26%20Habit%20Reset%20%28Rs.49%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p31" class="pcard rv" data-cat="mind"><div class="glow" style="background:radial-gradient(circle,#0ea5e9,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#0ea5e9,#8b5cf6)">🧘</div><span class="tag t-mind" data-i18n="tag_mind">Mind</span></div><h3 data-i18n="p31.t">21-Day Focus &amp; Habit Reset</h3><p data-i18n="p31.d">Less phone, more deep work: one page a day for 21 days.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹49</b></div></div><a class="buy" style="background:linear-gradient(135deg,#0ea5e9,#8b5cf6)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%2021-Day%20Focus%20%26%20Habit%20Reset%20%28Rs.49%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="mind"><div class="glow" style="background:radial-gradient(circle,#16a34a,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#16a34a,#22d3ee)">🔁</div><span class="tag t-mind" data-i18n="tag_mind">Mind</span></div><h3 data-i18n="p32.t">Habits That Stick — 66-Day System</h3><p data-i18n="p32.d">Habit science in simple language, with a 66-day tracker.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹49</b></div></div><a class="buy" style="background:linear-gradient(135deg,#16a34a,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Habits%20That%20Stick%20%E2%80%94%2066-Day%20System%20%28Rs.49%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p32" class="pcard rv" data-cat="mind"><div class="glow" style="background:radial-gradient(circle,#16a34a,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#16a34a,#22d3ee)">🔁</div><span class="tag t-mind" data-i18n="tag_mind">Mind</span></div><h3 data-i18n="p32.t">Habits That Stick — 66-Day System</h3><p data-i18n="p32.d">Habit science in simple language, with a 66-day tracker.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹49</b></div></div><a class="buy" style="background:linear-gradient(135deg,#16a34a,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Habits%20That%20Stick%20%E2%80%94%2066-Day%20System%20%28Rs.49%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="mind"><div class="glow" style="background:radial-gradient(circle,#f59e0b,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#f59e0b,#10b981)">🪙</div><span class="tag t-mind" data-i18n="tag_mind">Mind</span></div><h3 data-i18n="p33.t">Money Mindset — The Psychology of Saving</h3><p data-i18n="p33.d">Saving psychology and a 30-day money mindset reset.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹49</b></div></div><a class="buy" style="background:linear-gradient(135deg,#f59e0b,#10b981)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Money%20Mindset%20%E2%80%94%20The%20Psychology%20of%20Saving%20%28Rs.49%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p33" class="pcard rv" data-cat="mind"><div class="glow" style="background:radial-gradient(circle,#f59e0b,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#f59e0b,#10b981)">🪙</div><span class="tag t-mind" data-i18n="tag_mind">Mind</span></div><h3 data-i18n="p33.t">Money Mindset — The Psychology of Saving</h3><p data-i18n="p33.d">Saving psychology and a 30-day money mindset reset.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b>₹49</b></div></div><a class="buy" style="background:linear-gradient(135deg,#f59e0b,#10b981)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20I%20want%20to%20order%3A%20Money%20Mindset%20%E2%80%94%20The%20Psychology%20of%20Saving%20%28Rs.49%29" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
 
-      <div class="pcard rv" data-cat="free"><div class="glow" style="background:radial-gradient(circle,#fbbf24,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#fbbf24,#ec4899)">🎁</div><span class="tag t-free" data-i18n="tag_free">Free</span></div><h3 data-i18n="p34.t">Free 20 AI Prompts — Sample Pack</h3><p data-i18n="p34.d">20 AI prompts, free. Check the quality before buying a bigger pack.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b class="free" data-i18n="price_free">Free</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20Free%20sample%20pack%20chahiye" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
+      <div id="p34" class="pcard rv" data-cat="free"><div class="glow" style="background:radial-gradient(circle,#fbbf24,transparent 70%)"></div><div class="ptop"><div class="icon" style="background:linear-gradient(135deg,#fbbf24,#ec4899)">🎁</div><span class="tag t-free" data-i18n="tag_free">Free</span></div><h3 data-i18n="p34.t">Free 20 AI Prompts — Sample Pack</h3><p data-i18n="p34.d">20 AI prompts, free. Check the quality before buying a bigger pack.</p><div class="prow"><span class="plabel" data-i18n="price_label">Price</span><div class="prices"><b class="free" data-i18n="price_free">Free</b></div></div><a class="buy" style="background:linear-gradient(135deg,#7c3aed,#22d3ee)" href="https://wa.me/917004202722?text=Hi%20DigiDas%21%20Free%20sample%20pack%20chahiye" target="_blank" rel="noopener" data-i18n="buy_wa">Order on WhatsApp →</a><span class="via" data-i18n="via_wa">We send a UPI link, then the file on WhatsApp</span></div>
     </div>
   </div>
 </section>
